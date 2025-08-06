@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Production builds
+frontend/build/
+frontend/dist/
+
+# Database
+database/*.db
+database/*.db-journal
+
+# Environment variables
+.env.local
+.env.production
+
+# Logs
+*.log
+logs/
+
+# Runtime
+.cache/
+.tmp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Puppeteer
+.local-chromium/
+
+# Backup files
+*.backup
+*.bak
